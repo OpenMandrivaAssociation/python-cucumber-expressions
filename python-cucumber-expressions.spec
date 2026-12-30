@@ -1,5 +1,5 @@
 Name:		python-cucumber-expressions
-Version:	20.2.0
+Version:	20.3.0
 Release:	1
 Source0:	https://files.pythonhosted.org/packages/source/c/cucumber-expressions/cucumber_expressions-%{version}.tar.gz
 Summary:	Cucumber Expressions - a simpler alternative to Regular Expressions
